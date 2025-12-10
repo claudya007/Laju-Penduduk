@@ -14,7 +14,7 @@ export default function ApiDocPage() {
             description: "API untuk mengambil data pertumbuhan penduduk Indonesia dari Supabase"
         },
         servers: [
-            { url: "http://localhost:3000", description: "Local Server" }
+            { url: "/", description: "Default Server" }
         ],
         paths: {
             "/api/laju-penduduk": {
